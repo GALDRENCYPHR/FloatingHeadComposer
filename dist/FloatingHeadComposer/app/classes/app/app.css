@@ -1,0 +1,26 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #11141a;
+    -fx-text-fill: #e8ebf2;
+}
+
+.label {
+    -fx-text-fill: #e8ebf2;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to right, #3a6fd8, #4fb0f7);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.text-field, .combo-box, .slider {
+    -fx-background-color: #1b1f2a;
+    -fx-text-fill: #e8ebf2;
+    -fx-border-color: #2f3545;
+}
+
+.status-label {
+    -fx-text-fill: #9ad16b;
+    -fx-font-weight: bold;
+}

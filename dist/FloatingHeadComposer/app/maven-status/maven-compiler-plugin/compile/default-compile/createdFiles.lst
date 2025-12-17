@@ -1,0 +1,17 @@
+app\MainApp.class
+app\video\ExportJob$JobStatus.class
+app\video\ExportJob.class
+app\video\PresetManager.class
+app\video\OverlaySettings.class
+app\video\FfmpegRunner.class
+app\video\JobQueue.class
+app\video\OverlaySettings$AudioMode.class
+app\ui\MainView$1.class
+app\ui\MainView$2.class
+app\video\OverlaySettings$Position.class
+app\video\OverlaySettings$Preset.class
+app\ui\MainView.class
+app\video\FfmpegRunner$1.class
+app\util\PathUtil.class
+app\video\PresetManager$PresetConfig.class
+app\video\PresetManager$1.class

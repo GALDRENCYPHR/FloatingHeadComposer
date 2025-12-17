@@ -1,0 +1,5 @@
+<?xml version="1.0" ?>
+<jpackage-state version="25" platform="windows">
+  <app-version>0.1.0</app-version>
+  <main-launcher>FloatingHeadComposer</main-launcher>
+  <main-class>app.MainApp</main-class></jpackage-state>
