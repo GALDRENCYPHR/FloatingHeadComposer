@@ -1,11 +1,11 @@
-FloatingHeadComposer
+# FloatingHeadComposer
 
 FloatingHeadComposer is a Windows desktop app that merges a screen recording with a floating head video.
 Everything runs locally on your machine using FFmpeg.
 
-No servers. No uploads. Your files stay on your PC.
+**No servers. No uploads. Your files stay on your PC.**
 
-What the app does
+## What the app does
 
 Takes two videos
 
@@ -19,42 +19,41 @@ Exports a single MP4 file
 
 Runs fully offline on Windows
 
-How it is built
-Architecture
+## How it is built (Architecture)
 
-Language: Java
+**Language: Java**
 
-UI: JavaFX
+**UI: JavaFX**
 
-Video processing: FFmpeg
+**Video processing: FFmpeg**
 
-Build tool: Maven
+**Build tool: Maven**
 
 Packaging: jpackage app image
 
-The app uses JavaFX for the interface and calls FFmpeg directly to perform video composition.
-FFmpeg handles scaling, overlay, and audio selection.
+**The app uses JavaFX for the interface and calls FFmpeg directly to perform video composition.
+FFmpeg handles scaling, overlay, and audio selection.**
 
-There is no backend. No cloud services. No telemetry.
+**There is no backend. No cloud services. No telemetry.**
 
-Core components
+## Core components
 
-MainApp
+### MainApp
 JavaFX application entry point.
 
-MainView
+### MainView
 UI layout and user interactions.
 
-OverlaySettings
+### OverlaySettings
 Stores overlay position, scale, margin, and audio settings.
 
-FfmpegRunner
+### FfmpegRunner
 Builds and executes FFmpeg commands.
 
-PathUtil
+### PathUtil
 Locates ffmpeg.exe and ffprobe.exe at runtime.
 
-Why this approach
+# Why this approach
 
 FFmpeg is reliable and fast for video processing.
 
@@ -64,27 +63,27 @@ jpackage bundles Java and JavaFX so users do not need Java installed.
 
 Running locally avoids privacy and hosting issues.
 
-Requirements to build
+## Requirements to build
 
-Windows 10 or newer
+**Windows 10 or newer**
 
-JDK 25
+**JDK 25**
 
-Maven 3.9+
+**Maven 3.9+**
 
-FFmpeg
+**FFmpeg**
 
-JavaFX SDK 25.0.1
+**JavaFX SDK 25.0.1**
 
-JavaFX jmods 25.0.1
+**JavaFX jmods 25.0.1**
 
-These versions are known to work together.
-Do not mix Java and JavaFX versions unless you know what you are doing.
+_These versions are known to work together.
+Do not mix Java and JavaFX versions unless you know what you are doing._
 
 Install dependencies
 Install JDK 25
 
-Run in PowerShell:
+## Run in PowerShell:
 
 winget install --id EclipseAdoptium.Temurin.25.JDK -e
 
@@ -142,7 +141,7 @@ From the project root:
 mvn clean package
 
 
-This creates:
+## This creates:
 
 target\FloatingHeadComposer-0.1.0.jar
 
@@ -178,7 +177,7 @@ jpackage --type app-image `
   --win-console
 
 
-The app will appear in:
+## The app will appear in:
 
 dist\FloatingHeadComposer
 
@@ -188,14 +187,14 @@ If you are using the packaged app:
 
 Open the app folder.
 
-Double click FloatingHeadComposer.exe.
+**Double click FloatingHeadComposer.exe.**
 
 The app launches.
 
-If Windows SmartScreen appears, click More info, then Run anyway.
+_If Windows SmartScreen appears, click More info, then Run anyway._
 
-How to use the app
-Step 1. Select videos
+# How to use the app
+### Step 1. Select videos
 
 Choose a screen recording video.
 
@@ -203,7 +202,7 @@ Choose a head camera video.
 
 MP4 with H.264 works best.
 
-Step 2. Adjust layout
+### Step 2. Adjust layout
 
 Pick head position.
 
@@ -213,11 +212,11 @@ Set margin.
 
 Choose audio source.
 
-Step 3. Choose output folder
+### Step 3. Choose output folder
 
 Select where the final video will be saved.
 
-Step 4. Export
+### Step 4. Export
 
 Click Export.
 
@@ -250,7 +249,7 @@ Verify with:
 ffmpeg -version
 ffprobe -version
 
-Common issues
+## Common issues
 App runs as jar but fails when packaged
 
 JavaFX jmods are missing or mismatched.
